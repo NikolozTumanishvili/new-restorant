@@ -1,34 +1,307 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Document</title>
-    <link rel="stylesheet" href="./style.css">
-</head>
-<body>
-    <header>
-        <div class="nav-position">
-            <nav>
-                <a href="">
-                    <img src="./images/logo.png" alt="logo">
-                </a>
-                <a href="">Home</a>
-                <a href="">Menu</a>
-                <a href="">Contact</a>
-            </nav>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Karla:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap"
+    />
+    <link rel="stylesheet" href="./style.css" />
 
-            <div class="header-btn-cont">
-                <button class="header-btn">Lang</button>
-                <button class="header-btn">Login</button>
-            </div>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css"
+      integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <header>
+      <div class="nav-position">
+        <nav>
+          <a href="">
+            <img src="./images/logo.png" alt="logo" />
+          </a>
+          <a href="">Home</a>
+          <a href="">Menu</a>
+          <a href="">Contact</a>
+        </nav>
+
+        <div class="header-btn-cont">
+          <button class="header-btn">Lang</button>
+          <button class="header-btn">Login</button>
         </div>
+      </div>
     </header>
 
     <main>
-        <section class="hero">
+      <section class="hero">
+        <p class="hero-name">LA CARTE</p>
+        <h1 class="hero-title">The menu</h1>
+        <p class="hero-subtitle">
+          Cooked from scratch every day. Prices are in dollars, service is on
+          the house.
+        </p>
+      </section>
 
+      <section class="card-container">
+        <section class="category-container">
+          <div class="category-btns">
+            <button class="category-btn all">Everything</button>
+            <button class="category-btn">Starters</button>
+            <button class="category-btn">Main</button>
+            <button class="category-btn">Bakery</button>
+            <button class="category-btn">Desserts</button>
+            <button class="category-btn">Drinks</button>
+          </div>
+
+          <div class="search-cont">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input type="search" />
+          </div>
         </section>
+
+        <article class="card">
+          <div class="card-img">
+            <img src="" alt="" />
+          </div>
+
+          <div class="card-text">
+            <h3 class="product-name">Baguette Tradition</h3>
+            <p class="product-desc">
+              Crackling crust, open crumb — baked twice daily.
+            </p>
+
+            <div class="card-btn-cont">
+              <button class="card-btn">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-img">
+            <img src="" alt="" />
+          </div>
+
+          <div class="card-text">
+            <h3 class="product-name">Boeuf Bourguignon</h3>
+            <p class="product-desc">
+              Beef stewed in Burgundy wine with lardons and carrots.
+            </p>
+
+            <div class="card-btn-cont">
+              <button class="card-btn">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-img">
+            <img src="" alt="" />
+          </div>
+
+          <div class="card-text">
+            <h3 class="product-name">Bordeaux Rouge (glass)</h3>
+            <p class="product-desc">
+              House red — round, dark fruit, soft tannins.
+            </p>
+
+            <div class="card-btn-cont">
+              <button class="card-btn">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-img">
+            <img src="" alt="" />
+          </div>
+
+          <div class="card-text">
+            <h3 class="product-name">Bouillabaisse</h3>
+            <p class="product-desc">
+              Marseille fish stew with rouille and toasted baguette.
+            </p>
+
+            <div class="card-btn-cont">
+              <button class="card-btn">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-img">
+            <img src="" alt="" />
+          </div>
+
+          <div class="card-text">
+            <h3 class="product-name">Brioche</h3>
+            <p class="product-desc">
+              Golden egg-and-butter loaf, soft as a cloud.
+            </p>
+
+            <div class="card-btn-cont">
+              <button class="card-btn">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-img">
+            <img src="" alt="" />
+          </div>
+
+          <div class="card-text">
+            <h3 class="product-name">Café au Lait</h3>
+            <p class="product-desc">
+              Rich espresso with steamed milk in a wide cup.
+            </p>
+
+            <div class="card-btn-cont">
+              <button class="card-btn">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-img">
+            <img src="" alt="" />
+          </div>
+
+          <div class="card-text">
+            <h3 class="product-name">Chablis (glass)</h3>
+            <p class="product-desc">Crisp, mineral white Burgundy.</p>
+
+            <div class="card-btn-cont">
+              <button class="card-btn">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-img">
+            <img src="" alt="" />
+          </div>
+
+          <div class="card-text">
+            <h3 class="product-name">Champagne Brut (glass)</h3>
+            <p class="product-desc">
+              Fine bubbles, brioche notes, celebration included.
+            </p>
+
+            <div class="card-btn-cont">
+              <button class="card-btn">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-img">
+            <img src="" alt="" />
+          </div>
+
+          <div class="card-text">
+            <h3 class="product-name">Citron Pressé</h3>
+            <p class="product-desc">
+              Fresh-squeezed lemon, still water, sugar on the side.
+            </p>
+
+            <div class="card-btn-cont">
+              <button class="card-btn">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-img">
+            <img src="" alt="" />
+          </div>
+
+          <div class="card-text">
+            <h3 class="product-name">Coq au Vin</h3>
+            <p class="product-desc">
+              Chicken braised slowly in red wine with mushrooms and pearl
+              onions.
+            </p>
+
+            <div class="card-btn-cont">
+              <button class="card-btn">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-img">
+            <img src="" alt="" />
+          </div>
+
+          <div class="card-text">
+            <h3 class="product-name">Crème Brûlée</h3>
+            <p class="product-desc">
+              Vanilla custard under a torched caramel shell.
+            </p>
+
+            <div class="card-btn-cont">
+              <button class="card-btn">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+      </section>
     </main>
-</body>
+
+    <footer>
+      <div class="embed-map-fixed">
+        <div class="embed-map-container">
+          <iframe
+            class="embed-map-frame"
+            frameborder="0"
+            scrolling="no"
+            marginheight="0"
+            marginwidth="0"
+            src="https://maps.google.com/maps?width=600&height=400&hl=en&q=tbilisi&t=&z=12&ie=UTF8&iwloc=B&output=embed"
+          ></iframe
+          ><a
+            href="https://cartoongames.io/channel/disney"
+            style="
+              font-size: 2px !important;
+              color: gray !important;
+              position: absolute;
+              bottom: 0;
+              left: 0;
+              z-index: 1;
+              max-height: 10px;
+              overflow: hidden;
+            "
+            >Disney Games</a
+          ><a
+            href="https://emulatorgameszone.com"
+            style="
+              font-size: 2px !important;
+              color: gray !important;
+              position: absolute;
+              bottom: 0;
+              left: 0;
+              z-index: 1;
+              max-height: 10px;
+              overflow: hidden;
+            "
+            >Emulator Games</a
+          >
+        </div>
+        <style>
+          .embed-map-fixed {
+            position: relative;
+            text-align: right;
+            width: 100%;
+            height: 400px;
+          }
+          .embed-map-container {
+            overflow: hidden;
+            background: none !important;
+            width: 100%;
+            height: 400px;
+          }
+          .embed-map-frame {
+            width: 100%;
+            height: 400px !important;
+          }
+        </style>
+      </div>
+    </footer>
+  </body>
 </html>
